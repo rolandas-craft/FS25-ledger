@@ -1,0 +1,26 @@
+{
+  "active_project": "zielonki-25",
+  "projects": [
+    {
+      "id": "zielonki-25",
+      "name": "Zielonki Farm",
+      "map": "Riverbend Springs",
+      "currency": "EUR",
+      "created_at": "2026-12-06T18:45:00Z"
+    },
+    {
+      "id": "hutan-pantai-25",
+      "name": "Hutan Pantai Estate",
+      "map": "Hutan Pantai",
+      "currency": "EUR",
+      "created_at": "2026-12-06T18:50:00Z"
+    },
+    {
+      "id": "zielonka-25",
+      "name": "Zielonka Cooperative",
+      "map": "Zielonka",
+      "currency": "EUR",
+      "created_at": "2026-12-06T18:55:00Z"
+    }
+  ]
+}

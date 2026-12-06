@@ -1,11 +1,11 @@
 import argparse
 
 
-def handle_create():
+def handle_project_create():
     print("Creating a project...")
 
 
-def handle_list():
+def handle_project_list():
     print("Listing projects...")
 
 
@@ -40,9 +40,9 @@ def main():
 
     if args.command in ("project", "proj"):
         if args.create:
-            handle_create()
+            handle_project_create()
         elif args.list:
-            handle_list()
+            handle_project_list()
 
 
 if __name__ == "__main__":
